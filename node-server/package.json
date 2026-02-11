@@ -1,0 +1,23 @@
+{
+  "name": "node-hello-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "hello-world"
+  ],
+  "author": "Manus",
+  "license": "MIT",
+  "description": "A simple Node.js Express server with a web frontend",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  }
+}
