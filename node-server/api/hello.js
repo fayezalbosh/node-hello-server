@@ -41,4 +41,12 @@ app.use((err, req, res, next) => {
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
-module.exports = app;
+module.exports = (req, res) => {
+  const { name = 'World' } = req.query;
+  res.status(200).json({
+    message: `Hello ${name}!`,
+    status: "OK",
+    timestamp: new Date().toISOString()
+  });
+};
+
